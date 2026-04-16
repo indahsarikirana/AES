@@ -1,0 +1,10 @@
+rank,model_name,model_path,test_loss,test_rmse
+1,model_aes_lr_3e-5_batch_8,D:/KULIAH/TA/AES/aes/models/model_aes_lr_3e-5_batch_8,0.001013069399050437,0.3077231814926455
+2,model_aes_lr_2e-5_batch_8,D:/KULIAH/TA/AES/aes/models/model_aes_lr_2e-5_batch_8,0.0009863638697424904,0.3078959337428738
+3,model_aes_lr_3e-5_batch_16,D:/KULIAH/TA/AES/aes/models/model_aes_lr_3e-5_batch_16,0.0010134593903785571,0.30959999832635704
+4,model_aes_lr_1e-5_batch_8,D:/KULIAH/TA/AES/aes/models/model_aes_lr_1e-5_batch_8,0.0010458251199452206,0.3153071445959244
+5,model_aes_lr_1e-5_batch_16,D:/KULIAH/TA/AES/aes/models/model_aes_lr_1e-5_batch_16,0.0010784717742353678,0.3196106991475868
+6,model_aes_lr_2e-5_batch_32,D:/KULIAH/TA/AES/aes/models/model_aes_lr_2e-5_batch_32,0.0011205155024072155,0.32373379436643196
+7,model_aes_lr_3e-5_batch_32,D:/KULIAH/TA/AES/aes/models/model_aes_lr_3e-5_batch_32,0.0011779801425291225,0.32975891298043875
+8,model_aes_lr_2e-5_batch_16,D:/KULIAH/TA/AES/aes/models/model_aes_lr_2e-5_batch_16,0.001176124147605151,0.3333200797287278
+9,model_aes_lr_1e-5_batch_32,D:/KULIAH/TA/AES/aes/models/model_aes_lr_1e-5_batch_32,0.0012570616090670228,0.34718387100561804
